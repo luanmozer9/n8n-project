@@ -1,0 +1,26 @@
+{
+  "name": "Random",
+  "displayName": "Random Number",
+  "group": ["transform"],
+  "version": 1,
+  "description": "Gera um número aleatório entre um mínimo e um máximo",
+  "defaults": { "name": "Random Number" },
+  "inputs": ["main"],
+  "outputs": ["main"],
+  "properties": [
+    {
+      "displayName": "Mínimo",
+      "name": "min",
+      "type": "number",
+      "default": 0,
+      "description": "Valor mínimo do número aleatório"
+    },
+    {
+      "displayName": "Máximo",
+      "name": "max",
+      "type": "number",
+      "default": 100,
+      "description": "Valor máximo do número aleatório"
+    }
+  ]
+}
